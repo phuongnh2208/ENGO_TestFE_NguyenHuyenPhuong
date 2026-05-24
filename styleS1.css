@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Section 1 */
+.section1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
+.feature-left,
+.feature-right {
+  width: 45%;
+  height: 90%;
+  position: relative;
+}
+
+/* Feature left */
+.feature-left .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.381),
+    rgba(0, 0, 0, 0.051)
+  );
+  border-radius: 20px;
+  z-index: 0;
+}
+
+.feature-left img {
+  width: 85%;
+  height: auto;
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.feature-left .text {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.feature-left .text p {
+  position: absolute;
+  color: #898989aa;
+  font-size: clamp(12px, 1vw, 18px);
+  top: clamp(16px, 2vw, 30px);
+  left: clamp(16px, 2vw, 40px);
+}
+
+.feature-left .text h1 {
+  position: absolute;
+  color: #f5f5f5;
+  line-height: 0.9;
+  font-size: clamp(60px, 8vw, 100px);
+  left: clamp(16px, 2vw, 40px);
+  bottom: clamp(20px, 3vw, 50px);
+}
+
+.feature-left .text h1 .small-text {
+  display: block;
+  font-size: clamp(18px, 2vw, 25px);
+}
+/* Feature right */
+.feature-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Feature top */
+.feature-top {
+  width: 100%;
+  height: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content:space-between;
+  background-color: #F7F7F8;
+  border-radius: 20px;
+  text-align: center;
+  padding: clamp(16px, 2vw, 40px);
+}
+
+.feature-top h2 {
+  font-size: clamp(25px, 3vw, 35px);
+  line-height: 1.2;
+  font-weight: 200;
+  letter-spacing: 0.8px;
+  color: #222;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.feature-top .item-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.feature-top .item-list .item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.feature-top .item img {
+  width: 40px;
+  height: 40px; 
+  object-fit: contain;
+}
+
+.feature-top .item p {
+  font-size: clamp(16px, 1.2vw, 22px);
+  line-height: 1.3;
+  color: #222;
+}
+
+.feature-top .item-list .line {
+  width: 1px;
+  height: 90px;
+  background-color: #b8b8b8;
+}
+  
+/* Feature bottom */
+.feature-bottom {
+  position: relative;
+  width: 100%;
+  height: 50%;
+  border-radius: 20px;
+  background-image: url("./assets/images/Section1-2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.feature-bottom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.btn-shop-all {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: none;
+  background-color: #8B846D;
+  color: white;
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+@media screen and (max-width: 768px) {
+  .section1 {
+    display: block;
+    height: auto;
+    padding: 20px;
+  }
+
+  .feature-left,
+  .feature-right {
+    width: 100%;
+  }
+
+  .feature-left {
+    height: 550px;
+    margin-bottom: 20px;
+  }
+
+  .feature-right {
+    display: block;
+    flex-direction: column;
+
+  }
+
+  .feature-top,
+  .feature-bottom {
+    height: auto;
+    min-height: 300px;
+  }
+
+  .feature-top .item-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .feature-top .item-list .item {
+    width: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 30px;
+  }
+  .feature-top .item img {
+    width: 50px;
+    height: 50px; 
+    margin-left: 20px;
+  }
+  .feature-top .item p {
+    margin-left: 70px;
+  }
+   
+  .feature-top .item-list .line {
+    width: 100%;
+    height: 1px;
+  }
+
+  .feature-bottom {
+    margin-top: 20px;
+    background-image: url("./assets/images/Section1-3.png");
+  }
+
+  .feature-bottom .btn-shop-all {
+    background-color: #006df7;
+  }
+}
+
